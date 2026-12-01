@@ -3,16 +3,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "ambler": "ambler",
-    "test": "bun test --pass-with-no-tests",
+    "m3ud": "bun run src/main.ts",
+    "test": "bun test",
     "check": "tsc --noEmit",
-    "lint": "biome check",
-    "m3ud": "bun walks/m3ud.ts"
+    "lint": "biome check"
   },
   "devDependencies": {
-    "ambler": "github:argenkiwi/ambler-ts",
     "@biomejs/biome": "2.6.8",
     "@types/bun": "1.4.5",
     "typescript": "7.0.2"
+  },
+  "main": "./src/index.ts",
+  "dependencies": {
+    "anda": "github:argenkiwi/anda-ts"
   }
 }
