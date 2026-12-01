@@ -1,3 +1,4 @@
+#!/usr/bin/env bun
 import { SystemEnv } from "./env/system";
 import { m3udGraph } from "./graph";
 import { M3udState } from "./state";

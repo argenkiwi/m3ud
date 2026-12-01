@@ -14,6 +14,9 @@
     "typescript": "7.0.2"
   },
   "main": "./src/index.ts",
+  "bin": {
+    "m3ud": "./src/main.ts"
+  },
   "dependencies": {
     "anda": "github:argenkiwi/anda-ts"
   }
