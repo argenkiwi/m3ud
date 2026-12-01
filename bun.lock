@@ -4,10 +4,12 @@
   "workspaces": {
     "": {
       "name": "m3ud",
+      "dependencies": {
+        "anda": "github:argenkiwi/anda-ts",
+      },
       "devDependencies": {
         "@biomejs/biome": "2.6.8",
         "@types/bun": "1.4.5",
-        "ambler": "github:argenkiwi/ambler-ts",
         "typescript": "7.0.2",
       },
     },
@@ -79,7 +81,7 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.0.2", "", { "os": "win32", "cpu": "x64" }, "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="],
 
-    "ambler": ["ambler@github:argenkiwi/ambler-ts#8756b8a", { "bin": { "ambler": "cli.ts" } }, "argenkiwi-ambler-ts-8756b8a", "sha512-YGhMll9iDR2muDI+DGPHaBQ+iosgXH9dZtN3SjYmcPcNtupbIpRzHdvZ9uLJIM2vDT0s4JFMLIwK6SA1P2A85g=="],
+    "anda": ["anda@github:argenkiwi/anda-ts#4698390", {}, "argenkiwi-anda-ts-4698390", "sha512-RI0puyriJKBzOs/Maru/Pll0KLlaR/mMlfutyJNkViqIOxMuIPf/qmSQUzn73WcOpPyzoI0NwGjWajHlWYQU4g=="],
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 

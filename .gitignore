@@ -16,9 +16,8 @@ node_modules/
 # OS
 .DS_Store
 
-# Agent settings are local; the skills link is shared
+# Agent settings are local
 /.claude/*
-!/.claude/skills
 
 # Zettelkasten index (derived from notes/)
 /.azk
