@@ -95,7 +95,7 @@ flowchart TD
     H --> X
 ```
 
-The full behaviour of each step is described in [`specs/m3ud.md`](specs/m3ud.md).
+The full behaviour of each step is described in [`specs.md`](specs.md).
 
 ### Project structure
 
@@ -108,7 +108,7 @@ src/env/         # SystemEnv (real) and ScriptedEnv (tests)
 src/nodes/       # One file per step
 src/utils/       # Helpers behind the ports (fetching, downloading, prompting)
 test/            # Node tests and end-to-end graph tests
-specs/m3ud.md    # Specification of the graph
+specs.md         # Specification of the graph
 notes/           # Design notes and gotchas
 ```
 
